@@ -4,8 +4,8 @@ export const personal = {
   tagline:
     "Building reliable systems end to end — from Kubernetes platform infrastructure and backend services to full-stack applications, across AWS and GCP.",
   email: "bandhanpatel1804@gmail.com",
-  linkedin: "https://linkedin.com/in/bpatel1804",
-  github: "https://github.com/Hellblazer1804",
+  linkedin: "https://linkedin.com/in/bandhanpatel",
+  github: "https://github.com/bandhanp1804",
   location: "Atlanta, GA",
 };
 
@@ -116,7 +116,7 @@ export const projects = [
       "Trace-driven spot emulator replaying real SkyPilot AWS preemption traces; Discord webhooks for experiment completion alerts",
     ],
     stack: ["Python", "Kubernetes (kubeadm)", "Fission", "MySQL", "Prometheus", "AWS Spot"],
-    github: "https://github.com/Hellblazer1804/faas-spot",
+    github: "https://github.com/bandhanp1804/faas-spot",
     paper: true,
     thesis: "https://www.proquest.com/dissertations-theses/fault-tolerant-cost-efficient-serverless-workflow/docview/3382275335/se-2?accountid=14537",
   },
@@ -224,7 +224,7 @@ export const projects = [
       "Docker-containerized PostgreSQL with Hibernate ORM via Spring Boot",
     ],
     stack: ["Java", "Spring Boot", "PostgreSQL", "Docker", "React", "JWT", "BCrypt"],
-    github: "https://github.com/Hellblazer1804",
+    github: "https://github.com/bandhanp1804",
     paper: false,
   },
   {
